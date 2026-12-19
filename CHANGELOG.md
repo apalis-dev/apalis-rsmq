@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tracing from 0.1.44 to 0.1.45 ([#36](https://github.com/apalis-dev/apalis-rsmq/pull/36))
 ## [0.5.0](https://github.com/apalis-dev/apalis-rsmq/releases/tag/v0.5.0)
 
 - *deps(deps)*: bump serde_json from 1.0.154 to 1.0.157 ([#32](https://github.com/apalis-dev/apalis-rsmq/pull/32))
