@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "apalis"
-version = "1.4.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed535be047f355f54bd03fc2f298e4f5e9ea894b5237b4c3fc6208d523018374"
+checksum = "5d761dedb4a6ebd8f78249d583f78d08476d4adc601f5698ebdfe621edff4734"
 dependencies = [
  "apalis-core",
  "futures-util",
@@ -19,9 +19,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-codec"
-version = "1.4.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "495a1684cf30fd02e8d6f1fff980bd371a1317f0cb4b3a31614bcc9d8ca4a440"
+checksum = "43b5ebc6a2f5731ca7004e5a62baa57549571ac17955800c71ee62cad23638cb"
 dependencies = [
  "apalis-core",
  "serde",
@@ -30,9 +30,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-core"
-version = "1.4.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1504a582fd92aa84fc009f4c99e525928d60f644c9f8defe4ad2f4402d78525d"
+checksum = "02220ea78f2082ab7207762bf384c4ff2e0b2bf5468d4bf61d142e5923942e2a"
 dependencies = [
  "dashmap",
  "futures-channel",
@@ -53,7 +53,7 @@ dependencies = [
 
 [[package]]
 name = "apalis-rsmq"
-version = "0.5.0"
+version = "0.6.0"
 dependencies = [
  "apalis",
  "apalis-codec",
@@ -74,9 +74,9 @@ dependencies = [
 
 [[package]]
 name = "apalis-workflow"
-version = "1.4.0"
+version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c7e48c9dafac7743647e9c9548d8339c23440427d31b2e146adc950b86392887"
+checksum = "44554800d0689f0a0734d8be4a87271cc301eb464ab8675da06bba5d8f4b6a0d"
 dependencies = [
  "apalis-codec",
  "apalis-core",
@@ -121,9 +121,9 @@ dependencies = [
 
 [[package]]
 name = "backon"
-version = "1.7.0"
+version = "1.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa51bf3329e243b4ceebb25fddaa797b3e2d225c733b215548ffd1fa99294d5d"
+checksum = "bb749c29d5eec277b9d87fa91883d43b3c11057adf8c4c6e1a257943ecbcdf9b"
 dependencies = [
  "fastrand",
 ]
@@ -558,9 +558,9 @@ checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
 name = "libc"
-version = "0.2.191"
+version = "0.2.192"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "litemap"
@@ -900,9 +900,9 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
 name = "smallvec"
-version = "1.16.6"
+version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
 
 [[package]]
 name = "socket2"
@@ -1060,9 +1060,9 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 
 [[package]]
 name = "tracing"
-version = "0.1.44"
+version = "0.1.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+checksum = "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77"
 dependencies = [
  "pin-project-lite",
  "tracing-attributes",
