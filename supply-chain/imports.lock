@@ -24,3 +24,7 @@ audited_as = "0.3.0"
 [[unpublished.apalis-rsmq]]
 version = "0.5.0"
 audited_as = "0.4.0"
+
+[[unpublished.apalis-rsmq]]
+version = "0.6.0"
+audited_as = "0.5.0"

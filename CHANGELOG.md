@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0](https://github.com/apalis-dev/apalis-rsmq/releases/tag/v0.6.0)
+
 - *deps(deps)*: bump tracing-subscriber from 0.3.23 to 0.3.24 ([#35](https://github.com/apalis-dev/apalis-rsmq/pull/35))
 ## [0.5.0](https://github.com/apalis-dev/apalis-rsmq/releases/tag/v0.5.0)
 
