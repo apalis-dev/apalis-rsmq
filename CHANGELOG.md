@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tokio from 1.54.2 to 1.55.0 ([#39](https://github.com/apalis-dev/apalis-rsmq/pull/39))
 ## [0.6.0](https://github.com/apalis-dev/apalis-rsmq/releases/tag/v0.6.0)
 
 - *deps(deps)*: bump tracing-subscriber from 0.3.23 to 0.3.24 ([#35](https://github.com/apalis-dev/apalis-rsmq/pull/35))
